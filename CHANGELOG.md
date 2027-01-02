@@ -19,3 +19,6 @@ All notable changes to this project are documented here.
 
 ### 2027-01-01
 - Routine maintenance checkpoint.
+
+### 2027-01-02
+- Documentation pass for clarity and consistency.
